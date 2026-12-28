@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/motorota-app/sw.js', { scope: '/motorota-app/' })})}
